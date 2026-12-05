@@ -49,4 +49,3 @@ Ultimo_Projecto/
 
 MIT para sentirme pro. Ver [LICENSE](LICENSE).
 
-<!-- MIT porque porque no -->
