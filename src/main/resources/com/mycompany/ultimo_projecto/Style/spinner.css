@@ -1,0 +1,57 @@
+/* Spinner: editor de texto + dos botones de flecha */
+
+.spinner {
+  -fx-background-color: -fx-color-2;
+  -fx-background-radius: 8;
+  -fx-padding: 0;
+}
+
+/* la caja de texto de adentro: el spinner se ve por detrás */
+.spinner .text-field {
+  -fx-background-color: transparent;
+  -fx-background-insets: 0;
+  -fx-background-radius: 8 0 0 8;
+  -fx-text-fill: #ffffff;
+  -fx-prompt-text-fill: -fx-shade-4;
+  -fx-highlight-fill: -fx-color-3;
+  -fx-highlight-text-fill: #ffffff;
+  -fx-padding: 4 6 4 8;
+}
+
+/* botones de arriba y abajo */
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+  -fx-background-color: -fx-color-2;
+  -fx-background-insets: 0;
+  -fx-padding: 0 7 0 7;
+}
+
+.spinner .increment-arrow-button { -fx-background-radius: 0 8 0 0; }
+.spinner .decrement-arrow-button { -fx-background-radius: 0 0 8 0; }
+
+.spinner .increment-arrow-button:hover,
+.spinner .decrement-arrow-button:hover,
+.spinner .increment-arrow-button:pressed,
+.spinner .decrement-arrow-button:pressed {
+  -fx-background-color: -fx-color-3;
+}
+
+/* las flechas son formas, no imágenes: se pintan con -fx-background-color */
+.spinner .increment-arrow,
+.spinner .decrement-arrow {
+  -fx-background-color: -fx-color-4;
+  -fx-background-insets: 0;
+  -fx-padding: 2.5 3.5 2.5 3.5;
+}
+
+.spinner .increment-arrow { -fx-shape: "M 3.5 0 L 7 5 L 0 5 z"; }
+.spinner .decrement-arrow { -fx-shape: "M 0 0 L 7 0 L 3.5 5 z"; }
+
+.spinner:hover .increment-arrow,
+.spinner:hover .decrement-arrow { -fx-background-color: -fx-color-5; }
+
+.spinner:focused {
+  -fx-border-color: -fx-color-4;
+  -fx-border-radius: 8;
+  -fx-border-width: 1;
+}

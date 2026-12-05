@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="adminRoot" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="620.0" prefWidth="960.0" style="-fx-background-color: -fx-color-1; -fx-border-color: -fx-color-4; -fx-border-width: 1; -fx-border-radius: 12; -fx-background-radius: 12;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ultimo_projecto.controller.AdminController">
+   <children>
+      <VBox styleClass="pad-lg, gap-md" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox fx:id="barraSup" alignment="CENTER_LEFT" minWidth="0.0" style="-fx-border-color: transparent transparent -fx-color-4 transparent; -fx-border-width: 0 0 1 0;" styleClass="pad-md, gap-md">
+               <children>
+                  <Label fx:id="lblTitulo" minWidth="0.0" style="-fx-text-fill: -fx-color-4;" styleClass="fs-18-b" text="Administración" />
+                  <Label fx:id="lblRol" style="-fx-background-color: -fx-color-2; -fx-text-fill: -fx-color-4; -fx-background-radius: 12; -fx-padding: 3 10 3 10;" styleClass="fs-10-b" text="ADMINISTRADOR" />
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Button fx:id="btnSalir" onAction="#volverDashboard" minWidth="0.0" style="-fx-background-color: -fx-color-2; -fx-border-color: -fx-color-4; -fx-border-radius: 11; -fx-background-radius: 11;" text="Salir">
+                     <styleClass>
+                        <String fx:value="fs-13" />
+                        <String fx:value="pad-btn" />
+                     </styleClass></Button>
+               </children>
+            </HBox>
+            <TabPane fx:id="tabs" style="-fx-background-color: transparent;" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+               <tabs>
+                  <Tab fx:id="tabProductos" text="Productos">
+                     <content>
+                        <VBox styleClass="pad-md, gap-sm">
+                           <children>
+                              <HBox styleClass="gap-sm">
+                                 <children>
+                                    <Button fx:id="btnNuevoProducto" onAction="#nuevoProducto" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13, pad-md" text="Nuevo" />
+                                    <Button fx:id="btnEditarProducto" onAction="#editarProducto" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Editar" />
+                                    <Button fx:id="btnEliminarProducto" onAction="#eliminarProducto" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Eliminar" />
+                                    <Region HBox.hgrow="ALWAYS" />
+                                    <Label fx:id="lblSoloActivos" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-10" text="solo activos" />
+                                 </children>
+                              </HBox>
+                              <TableView fx:id="tblProductos" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                                 <columns>
+                                    <TableColumn fx:id="colProdNombre" prefWidth="170.0" text="Nombre" />
+                                    <TableColumn fx:id="colProdCategoria" prefWidth="120.0" text="Categoría" />
+                                    <TableColumn fx:id="colProdPrecio" prefWidth="105.0" text="Precio" />
+                                    <TableColumn fx:id="colProdDisponible" prefWidth="105.0" text="Disponible" />
+                                 </columns>
+                              </TableView>
+                           </children>
+                        </VBox>
+                     </content>
+                  </Tab>
+                  <Tab fx:id="tabCategorias" text="Categorías">
+                     <content>
+                        <VBox styleClass="pad-md, gap-sm">
+                           <children>
+                              <HBox styleClass="gap-sm">
+                                 <children>
+                                    <Button fx:id="btnNuevaCategoria" onAction="#nuevaCategoria" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13, pad-md" text="Nuevo" />
+                                    <Button fx:id="btnEditarCategoria" onAction="#editarCategoria" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Editar" />
+                                    <Button fx:id="btnToggleCategoria" onAction="#toggleCategoria" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Activar / Desactivar" />
+                                 </children>
+                              </HBox>
+                              <TableView fx:id="tblCategorias" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                                 <columns>
+                                    <TableColumn fx:id="colCatNombre" prefWidth="325.0" text="Nombre" />
+                                    <TableColumn fx:id="colCatActiva" prefWidth="175.0" text="Activa" />
+                                 </columns>
+                              </TableView>
+                           </children>
+                        </VBox>
+                     </content>
+                  </Tab>
+                  <Tab fx:id="tabMesas" text="Mesas">
+                     <content>
+                        <VBox styleClass="pad-md, gap-sm">
+                           <children>
+                              <HBox styleClass="gap-sm">
+                                 <children>
+                                    <Button fx:id="btnNuevaMesa" onAction="#nuevaMesa" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13, pad-md" text="Nueva mesa" />
+                                    <Button fx:id="btnEditarMesa" onAction="#editarMesa" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Editar" />
+                                    <Button fx:id="btnEliminarMesa" onAction="#eliminarMesa" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Eliminar" />
+                                 </children>
+                              </HBox>
+                              <TableView fx:id="tblMesas" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                                 <columns>
+                                    <TableColumn fx:id="colMesaNumero" prefWidth="110.0" text="Número" />
+                                    <TableColumn fx:id="colMesaCapacidad" prefWidth="150.0" text="Capacidad" />
+                                    <TableColumn fx:id="colMesaEstado" prefWidth="240.0" text="Estado" />
+                                 </columns>
+                              </TableView>
+                           </children>
+                        </VBox>
+                     </content>
+                  </Tab>
+                  <Tab fx:id="tabClientes" text="Clientes">
+                     <content>
+                        <VBox styleClass="pad-md, gap-sm">
+                           <children>
+                              <HBox styleClass="gap-sm">
+                                 <children>
+                                    <Button fx:id="btnNuevoCliente" onAction="#nuevoCliente" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13, pad-md" text="Nuevo" />
+                                    <Button fx:id="btnNuevoRepartidor" onAction="#nuevoRepartidor" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13, pad-md" text="Nuevo repartidor" />
+                                    <Button fx:id="btnEditarCliente" onAction="#editarCliente" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Editar" />
+                                 </children>
+                              </HBox>
+                              <TableView fx:id="tblClientes" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                                 <columns>
+                                    <TableColumn fx:id="colCliNombre" prefWidth="180.0" text="Nombre" />
+                                    <TableColumn fx:id="colCliTelefono" prefWidth="120.0" text="Teléfono" />
+                                    <TableColumn fx:id="colCliDireccion" prefWidth="200.0" text="Dirección" />
+                                 </columns>
+                              </TableView>
+                           </children>
+                        </VBox>
+                     </content>
+                  </Tab>
+                  <Tab fx:id="tabUsuarios" text="Usuarios">
+                     <content>
+                        <VBox styleClass="pad-md, gap-sm">
+                           <children>
+                              <HBox styleClass="gap-sm">
+                                 <children>
+                                    <Button fx:id="btnNuevoUsuario" onAction="#nuevoUsuario" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13, pad-md" text="Nuevo" />
+                                    <Button fx:id="btnEditarUsuario" onAction="#editarUsuario" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Editar" />
+                                    <Button fx:id="btnEliminarUsuario" onAction="#eliminarUsuario" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Eliminar" />
+                                 </children>
+                              </HBox>
+                              <TableView fx:id="tblUsuarios" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                                 <columns>
+                                    <TableColumn fx:id="colUsuLogin" prefWidth="140.0" text="Usuario" />
+                                    <TableColumn fx:id="colUsuNombre" prefWidth="220.0" text="Nombre" />
+                                    <TableColumn fx:id="colUsuRol" prefWidth="140.0" text="Rol" />
+                                 </columns>
+                              </TableView>
+                           </children>
+                        </VBox>
+                     </content>
+                  </Tab>
+                  <Tab fx:id="tabFacturas" text="Facturas">
+                     <content>
+                        <VBox styleClass="pad-md, gap-sm">
+                           <children>
+                              <HBox styleClass="gap-sm">
+                                 <children>
+                                    <Label fx:id="lblHistorial" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Historial de facturas emitidas" />
+                                    <Region HBox.hgrow="ALWAYS" />
+                                    <Label fx:id="lblVentasHoy" style="-fx-text-fill: -fx-color-5;" styleClass="fs-13-b" text="Ventas de hoy: L. 0.00" />
+                                 </children>
+                              </HBox>
+                              <TableView fx:id="tblFacturas" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                                 <columns>
+                                    <TableColumn fx:id="colFacNumero" prefWidth="70.0" text="Número" />
+                                    <TableColumn fx:id="colFacPedido" prefWidth="90.0" text="Pedido" />
+                                    <TableColumn fx:id="colFacMetodo" prefWidth="120.0" text="Método de pago" />
+                                    <TableColumn fx:id="colFacTotal" prefWidth="100.0" text="Total" />
+                                    <TableColumn fx:id="colFacFecha" prefWidth="120.0" text="Fecha" />
+                                 </columns>
+                              </TableView>
+                           </children>
+                        </VBox>
+                     </content>
+                  </Tab>
+               </tabs>
+            </TabPane>
+         </children>
+      </VBox>
+   </children>
+   <stylesheets>
+      <URL value="@Style/palette.css" />
+      <URL value="@Style/pad.css" />
+      <URL value="@Style/font.css" />
+      <URL value="@Style/tableview.css" />
+      <URL value="@Style/tabpane.css" />
+   </stylesheets>
+</AnchorPane>

@@ -1,0 +1,13 @@
+.pad-xs { -fx-padding: 4; }
+.pad-sm { -fx-padding: 8; }
+.pad-md { -fx-padding: 12; }
+.pad-lg { -fx-padding: 16; }
+.pad-xl { -fx-padding: 24 32 24 32; }
+
+/* botones: mas ancho que alto (vertical / horizontal / vertical / horizontal) */
+.pad-btn { -fx-padding: 10 28 10 28; }
+
+.gap-sm { -fx-spacing: 8; }
+.gap-md { -fx-spacing: 12; }
+.gap-lg { -fx-spacing: 16; }
+

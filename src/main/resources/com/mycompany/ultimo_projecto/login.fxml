@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="385.0" prefWidth="347.0" style="-fx-background-color: -fx-color-1; -fx-border-color: -fx-color-4; -fx-border-width: 1; -fx-border-radius: 12; -fx-background-radius: 12;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ultimo_projecto.controller.LoginController">
+   <children>
+      <VBox styleClass="pad-xl, gap-md" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Label style="-fx-text-fill: -fx-color-4;" styleClass="fs-25-b" text="DubSnacks" />
+            <Label style="-fx-text-fill: -fx-color-4;" styleClass="fs-10" text="Sistema para Pedidos - Acceso Personal" />
+            <Label style="-fx-text-fill: -fx-color-4;" styleClass="fs-13" text="Usuario">
+               <VBox.margin>
+                  <Insets top="8.0" />
+               </VBox.margin>
+            </Label>
+            <TextField fx:id="txtUsuario" promptText="Ingrese aqui..." style="-fx-background-color: -fx-color-2; -fx-border-color: -fx-color-4; -fx-border-width: 2; -fx-background-radius: 10; -fx-border-radius: 10; -fx-background-insets: 0; -fx-prompt-text-fill: -fx-shade-4; -fx-padding: 8 12 8 12;" styleClass="fs-13" />
+            <Label style="-fx-text-fill: -fx-color-4;" styleClass="fs-13" text="Contraseña" />
+            <PasswordField fx:id="txtClave" promptText="Ingrese aqui..." style="-fx-background-color: -fx-color-2; -fx-border-color: -fx-color-4; -fx-border-width: 2; -fx-background-radius: 10; -fx-border-radius: 10; -fx-background-insets: 0; -fx-prompt-text-fill: -fx-shade-4; -fx-padding: 8 12 8 12;" styleClass="fs-13" />
+            <Label fx:id="lblError" minWidth="0.0" style="-fx-text-fill: #f87171;" styleClass="fs-13" text="" wrapText="true" />
+            <Region prefHeight="8.0" VBox.vgrow="ALWAYS" />
+            <Button fx:id="btnEntrar" onAction="#entrar" maxWidth="1.7976931348623157E308" mnemonicParsing="false" style="-fx-background-color: -fx-color-2; -fx-border-color: -fx-color-4; -fx-border-width: 1; -fx-background-radius: 14; -fx-border-radius: 14;" styleClass="fs-13-b, pad-btn" text="Entrar" />
+            <Label fx:id="lblDemo" minWidth="0.0" style="-fx-text-fill: -fx-shade-4; -fx-background-color: -fx-color-2_5; -fx-background-radius: 8; -fx-padding: 8 10 8 10;" styleClass="fs-10" text="Demo Info:&#10;Usuario admin - admin123 - ADMINISTRADOR&#10;Usuario cajero - caja123 - CAJERO&#10;Usuario cocina - cocina123 - COCINERO&#10;Usuario demo - demo123 - SI_BRO_ESTE_ROL_EXISTE_Y_TIENE_ACCESO_A_TODO" wrapText="true">
+               <VBox.margin>
+                  <Insets top="8.0" />
+               </VBox.margin>
+            </Label>
+         </children>
+      </VBox>
+   </children>
+   <stylesheets>
+      <URL value="@Style/palette.css" />
+      <URL value="@Style/pad.css" />
+      <URL value="@Style/font.css" />
+   </stylesheets>
+</AnchorPane>

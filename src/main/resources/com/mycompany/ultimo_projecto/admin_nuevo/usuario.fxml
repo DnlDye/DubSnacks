@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="388.0" prefWidth="420.0" style="-fx-background-color: -fx-color-1; -fx-border-color: -fx-color-4; -fx-border-width: 1; -fx-border-radius: 12; -fx-background-radius: 12;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ultimo_projecto.controller.FormUsuarioController">
+   <children>
+      <VBox styleClass="pad-lg, gap-sm" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Label minWidth="0.0" style="-fx-text-fill: -fx-color-4;" styleClass="fs-18-b" text="Nuevo usuario" />
+            <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Nombre completo" />
+            <TextField fx:id="txtNombre" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+            <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Usuario" />
+            <TextField fx:id="txtUsuario" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+            <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Clave" />
+            <TextField fx:id="txtClave" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+            <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Rol" />
+            <ComboBox fx:id="cmbRol" maxWidth="1.7976931348623157E308" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+            <HBox alignment="CENTER_RIGHT" styleClass="gap-sm">
+               <children>
+                  <Button fx:id="btnCancelar" onAction="#cancelar" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-btn" text="Cancelar" />
+                  <Button fx:id="btnGuardar" onAction="#guardar" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13-b, pad-btn" text="Guardar" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+   <stylesheets>
+      <URL value="@../Style/palette.css" />
+      <URL value="@../Style/pad.css" />
+      <URL value="@../Style/font.css" />
+      <URL value="@../Style/combobox.css" />
+   </stylesheets>
+</AnchorPane>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="cocinaRoot" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="960.0" style="-fx-background-color: -fx-color-1; -fx-border-color: -fx-color-4; -fx-border-width: 1; -fx-border-radius: 12; -fx-background-radius: 12;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ultimo_projecto.controller.CocinaController">
+   <children>
+      <VBox styleClass="pad-lg, gap-md" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox fx:id="barraSup" alignment="CENTER_LEFT" minWidth="0.0" style="-fx-border-color: transparent transparent -fx-color-4 transparent; -fx-border-width: 0 0 1 0;" styleClass="pad-md, gap-md">
+               <children>
+                  <Label fx:id="lblTitulo" minWidth="0.0" style="-fx-text-fill: -fx-color-4;" styleClass="fs-18-b" text="Cocina" />
+                  <Label fx:id="lblRol" style="-fx-background-color: -fx-color-2; -fx-text-fill: -fx-color-4; -fx-background-radius: 12; -fx-padding: 3 10 3 10;" styleClass="fs-10-b" text="COCINERO" />
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Button fx:id="btnRefrescar" onAction="#recargar" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-md" text="Refrescar" />
+                  <Button fx:id="btnSalir" onAction="#volverDashboard" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-btn" text="Volver" />
+               </children>
+            </HBox>
+            <SplitPane fx:id="split" dividerPositions="0.62" style="-fx-background-color: transparent; -fx-background-position: transparent; -fx-background-insets: 0; -fx-padding: 0;" VBox.vgrow="ALWAYS">
+               <items>
+                  <VBox minWidth="0.0" style="-fx-background-color: -fx-color-2_5; -fx-background-radius: 12; -fx-border-color: -fx-color-2; -fx-border-radius: 12;" styleClass="pad-md, gap-sm">
+                     <children>
+                        <Label fx:id="lblCola" minWidth="0.0" style="-fx-text-fill: -fx-color-4;" styleClass="fs-13-b" text="Cola de órdenes (por hora de ingreso)" />
+                        <TableView fx:id="tblOrdenes" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                           <columns>
+                              <TableColumn fx:id="colOrden" prefWidth="90.0" text="Orden" />
+                              <TableColumn fx:id="colIngreso" prefWidth="110.0" text="Ingreso" />
+                              <TableColumn fx:id="colTipo" prefWidth="175.0" text="Tipo" />
+                              <TableColumn fx:id="colEstado" prefWidth="125.0" text="Estado" />
+                           </columns>
+                        </TableView>
+                     </children>
+                  </VBox>
+                  <VBox minWidth="240.0" prefWidth="340.0" style="-fx-background-color: -fx-color-2_5; -fx-background-radius: 12; -fx-border-color: -fx-color-2; -fx-border-radius: 12;" styleClass="pad-md, gap-sm">
+                     <children>
+                        <Label fx:id="lblOrden" minWidth="0.0" style="-fx-text-fill: -fx-color-4;" styleClass="fs-13-b" text="Orden #000" />
+                        <Label fx:id="lblMesa" minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Mesa 4 · Facturada 12:41" />
+                        <ListView fx:id="lstDetalle" minHeight="80.0" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                           <items>
+                              <FXCollections fx:factory="observableArrayList">
+                                 <String fx:value="2x Combo Clásico" />
+                                 <String fx:value="1x Papas grandes" />
+                                 <String fx:value="1x Refresco" />
+                              </FXCollections>
+                           </items>
+                        </ListView>
+                        <Label fx:id="lblInicio" minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Inicio:  --:--" />
+                        <Label fx:id="lblFin" minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Fin:  --:--" />
+                        <Label fx:id="lblEstado" minWidth="0.0" style="-fx-text-fill: -fx-color-5;" styleClass="fs-13-b" text="Estado: FACTURADO" />
+                        <Button fx:id="btnIniciar" onAction="#iniciar" maxWidth="1.7976931348623157E308" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13-b, pad-btn" text="Iniciar preparación" />
+                        <Button fx:id="btnListo" onAction="#listo" maxWidth="1.7976931348623157E308" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-btn" text="Marcar listo" />
+                        <Button fx:id="btnEliminar" onAction="#eliminar" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: #f87171;" styleClass="fs-13, pad-btn" text="Eliminar orden" />
+                     </children>
+                  </VBox>
+               </items>
+            </SplitPane>
+         </children>
+      </VBox>
+   </children>
+   <stylesheets>
+      <URL value="@Style/palette.css" />
+      <URL value="@Style/pad.css" />
+      <URL value="@Style/font.css" />
+      <URL value="@Style/tableview.css" />
+      <URL value="@Style/listview.css" />
+      <URL value="@Style/splitpane.css" />
+   </stylesheets>
+</AnchorPane>

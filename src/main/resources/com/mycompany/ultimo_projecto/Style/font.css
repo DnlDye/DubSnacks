@@ -1,0 +1,26 @@
+/* fs = font-size */
+
+.fs-10 { -fx-font-size: 10px; -fx-font-weight: normal; }
+.fs-10-b { -fx-font-size: 10px; -fx-font-weight: bold; }
+
+.fs-13 { -fx-font-size: 13px; -fx-font-weight: normal; }
+.fs-13-b { -fx-font-size: 13px; -fx-font-weight: bold; }
+
+.fs-18 { -fx-font-size: 18px; -fx-font-weight: normal; }
+.fs-18-b { -fx-font-size: 18px; -fx-font-weight: bold; }
+
+.fs-25 { -fx-font-size: 25px; -fx-font-weight: normal; }
+.fs-25-b { -fx-font-size: 25px; -fx-font-weight: bold; }
+
+/* color de texto por defecto */
+.label,
+.button,
+.check-box,
+.radio-button,
+.text-field,
+.password-field,
+.combo-box,
+.menu-button {
+  -fx-text-fill: #ffffff;
+}
+

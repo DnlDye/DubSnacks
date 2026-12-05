@@ -1,0 +1,20 @@
+/* ListView: fondo, celdas y estado de seleccion */
+
+.list-view {
+  -fx-background-color: -fx-color-2_5;
+  -fx-background-radius: 8;
+  -fx-border-color: -fx-color-2;
+  -fx-border-radius: 8;
+  -fx-padding: 2;
+}
+
+.list-view .list-cell {
+  -fx-background-color: transparent;
+  -fx-text-fill: #ffffff;
+  -fx-border-color: transparent;
+  -fx-padding: 4 8 4 8;
+}
+
+.list-view .list-cell:filled:hover { -fx-background-color: -fx-color-2; }
+.list-view .list-cell:filled:selected { -fx-background-color: -fx-color-3; }
+.list-view .placeholder .label { -fx-text-fill: -fx-shade-4; }

@@ -1,0 +1,4 @@
+1&Daniel Dubon&admin&admin123&ADMINISTRADOR
+2&Caja 1&cajero&caja123&CAJERO
+3&Cocina 1&cocina&cocina123&COCINERO
+4&Demo&demo&demo123&SI_BRO_ESTE_ROL_EXISTE_Y_TIENE_ACCESO_A_TODO

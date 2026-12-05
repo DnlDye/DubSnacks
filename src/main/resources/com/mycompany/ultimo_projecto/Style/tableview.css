@@ -1,0 +1,31 @@
+/* TableView y sus sub-partes del skin (cabecera, filas, celdas) */
+
+.table-view {
+  -fx-background-color: transparent;
+  -fx-table-cell-border-color: transparent;
+}
+
+.table-view .column-header-background,
+.table-view .column-header-background .filler,
+.table-view .corner { -fx-background-color: -fx-color-2; }
+
+.table-view .column-header {
+  -fx-background-color: transparent;
+  -fx-size: 32px;
+}
+.table-view .column-header .label {
+  -fx-text-fill: -fx-color-5;
+  -fx-font-weight: bold;
+}
+
+.table-view .table-row-cell {
+  -fx-background-color: transparent;
+  -fx-border-color: transparent transparent -fx-color-2 transparent;
+  -fx-border-width: 0 0 1 0;
+}
+.table-view .table-row-cell:filled:selected { -fx-background-color: -fx-color-3; }
+.table-view .table-cell {
+  -fx-text-fill: #ffffff;
+  -fx-border-color: transparent;
+}
+.table-view .placeholder .label { -fx-text-fill: -fx-shade-4; }

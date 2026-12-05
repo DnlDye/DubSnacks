@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="560.0" prefWidth="880.0" style="-fx-background-color: -fx-color-1; -fx-border-color: -fx-color-4; -fx-border-width: 1; -fx-border-radius: 12; -fx-background-radius: 12;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ultimo_projecto.controller.NuevoPedidoController">
+   <children>
+      <VBox styleClass="pad-lg, gap-md" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Label minWidth="0.0" style="-fx-text-fill: -fx-color-4;" styleClass="fs-18-b" text="Nuevo pedido" />
+            <HBox styleClass="gap-md" VBox.vgrow="ALWAYS">
+               <children>
+                  <VBox minWidth="300.0" prefWidth="340.0" style="-fx-background-color: -fx-color-2_5; -fx-background-radius: 12; -fx-border-color: -fx-color-2; -fx-border-radius: 12;" styleClass="pad-md, gap-sm">
+                     <children>
+                        <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Tipo" />
+                        <ComboBox fx:id="cmbTipo" maxWidth="1.7976931348623157E308" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+                        <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Cliente" />
+                        <ComboBox fx:id="cmbCliente" maxWidth="1.7976931348623157E308" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+                        <StackPane minHeight="120.0" minWidth="0.0" VBox.vgrow="ALWAYS">
+                           <children>
+                              <VBox fx:id="pnlMesa" styleClass="gap-sm">
+                                 <children>
+                                    <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Mesa libre" />
+                                    <ComboBox fx:id="cmbMesa" maxWidth="1.7976931348623157E308" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+                                 </children>
+                              </VBox>
+                              <VBox fx:id="pnlVentanilla" styleClass="gap-sm">
+                                 <children>
+                                    <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Nombre de quien recoge" />
+                                    <TextField fx:id="txtNombreRecoge" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+                                    <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Turno" />
+                                    <TextField fx:id="txtTurno" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+                                 </children>
+                              </VBox>
+                              <VBox fx:id="pnlDomicilio" styleClass="gap-sm">
+                                 <children>
+                                    <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Dirección" />
+                                    <TextField fx:id="txtDireccion" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+                                    <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Teléfono" />
+                                    <TextField fx:id="txtTelefono" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+                                    <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Repartidor" />
+                                    <ComboBox fx:id="cmbRepartidor" maxWidth="1.7976931348623157E308" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" />
+                                    <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Costo de envío" />
+                                    <TextField fx:id="txtCostoEnvio" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" text="0" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </StackPane>
+                     </children>
+                  </VBox>
+                  <VBox minWidth="0.0" style="-fx-background-color: -fx-color-2_5; -fx-background-radius: 12; -fx-border-color: -fx-color-2; -fx-border-radius: 12;" styleClass="pad-md, gap-sm" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Label minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Agregar producto" />
+                        <HBox styleClass="gap-sm">
+                           <children>
+                              <ComboBox fx:id="cmbProducto" maxWidth="1.7976931348623157E308" minWidth="0.0" style="-fx-background-color: -fx-color-2;" styleClass="fs-13" HBox.hgrow="ALWAYS" />
+                              <Spinner fx:id="spnCantidad" prefWidth="90.0" styleClass="fs-13" />
+                              <Button fx:id="btnAgregar" onAction="#agregar" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13-b, pad-btn" text="Agregar" />
+                           </children>
+                        </HBox>
+                        <TableView fx:id="tblDetalles" minHeight="120.0" minWidth="0.0" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                           <columns>
+                              <TableColumn fx:id="colCant" prefWidth="60.0" text="Cant" />
+                              <TableColumn fx:id="colProducto" prefWidth="220.0" text="Producto" />
+                              <TableColumn fx:id="colSubtotal" prefWidth="100.0" text="Subtotal" />
+                           </columns>
+                        </TableView>
+                        <HBox alignment="CENTER_LEFT" styleClass="gap-md">
+                           <children>
+                              <Button fx:id="btnQuitar" onAction="#quitar" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-btn" text="Quitar" />
+                              <Region HBox.hgrow="ALWAYS" />
+                              <Label fx:id="lblSubtotal" minWidth="0.0" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-13" text="Subtotal  L. 0.00" />
+                              <Label fx:id="lblTotal" minWidth="0.0" style="-fx-text-fill: -fx-color-5;" styleClass="fs-18-b" text="Total  L. 0.00" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER_RIGHT" styleClass="gap-sm">
+               <children>
+                  <Button fx:id="btnCancelar" onAction="#cancelar" minWidth="0.0" style="-fx-background-color: transparent; -fx-border-color: -fx-color-4; -fx-border-radius: 14; -fx-background-radius: 14; -fx-text-fill: -fx-color-4;" styleClass="fs-13, pad-btn" text="Cancelar" />
+                  <Button fx:id="btnCrear" onAction="#crear" minWidth="0.0" style="-fx-background-color: -fx-color-3; -fx-background-radius: 14;" styleClass="fs-13-b, pad-btn" text="Crear pedido" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+   <stylesheets>
+      <URL value="@Style/palette.css" />
+      <URL value="@Style/pad.css" />
+      <URL value="@Style/font.css" />
+      <URL value="@Style/tableview.css" />
+      <URL value="@Style/combobox.css" />
+      <URL value="@Style/spinner.css" />
+      <URL value="@Style/slider.css" />
+   </stylesheets>
+</AnchorPane>

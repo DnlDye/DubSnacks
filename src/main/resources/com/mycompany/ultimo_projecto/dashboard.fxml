@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="316.0" prefWidth="742.0" style="-fx-background-color: -fx-color-1; -fx-border-color: -fx-color-4; -fx-border-width: 1; -fx-border-radius: 12; -fx-background-radius: 12;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ultimo_projecto.controller.DashboardController">
+   <children>
+      <VBox styleClass="pad-lg, gap-md" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox alignment="CENTER_LEFT" style="-fx-border-color: transparent transparent -fx-color-4 transparent; -fx-border-width: 0 0 1 0;" styleClass="pad-md, gap-md">
+               <children>
+                  <Label style="-fx-text-fill: -fx-color-4; -fx-font-weight: bold;" styleClass="fs-25-b" text="DubSnack" />
+                  <Label fx:id="lbl_rol" style="-fx-text-fill: -fx-color-4; -fx-background-color: -fx-color-2; -fx-background-radius: 12; -fx-font-size: 10; -fx-padding: 3 10 3 10;" text="ROL" />
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Label fx:id="lbl_usuario" style="-fx-text-fill: -fx-color-4; -fx-font-weight: bold;" text="Usuario" />
+                  <Button fx:id="btn_exit" onAction="#cerrarSesion" mnemonicParsing="false" style="-fx-background-color: -fx-color-2; -fx-text-fill: -fx-color-4; -fx-font-weight: bold;" text="Salir" />
+               </children>
+            </HBox>
+            <VBox styleClass="gap-sm">
+               <children>
+                  <Label fx:id="lbl_bienvenida" style="-fx-text-fill: -fx-shade-4;" styleClass="fs-18-b" text="Bienvenido" />
+                  <Label style="-fx-text-fill: -fx-shade-4;" styleClass="fs-10" text="Elija el modulo para empezar." />
+               </children>
+            </VBox>
+            <HBox styleClass="gap-md" VBox.vgrow="ALWAYS">
+               <children>
+                  <VBox maxWidth="1.7976931348623157E308" prefWidth="0.0" style="-fx-background-color: -fx-color-2_5; -fx-border-color: -fx-color-2; -fx-background-radius: 12; -fx-border-radius: 12;" styleClass="pad-md, gap-sm" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Label style="-fx-text-fill: -fx-shade-5; -fx-font-weight: bold;" styleClass="fs-13-b" text="Caja y Facturacion" />
+                        <Label style="-fx-text-fill: -fx-shade-4;" styleClass="fs-10-b" text="Facturar los pedidos " />
+                        <Button fx:id="btn_caja" onAction="#abrirCaja" maxWidth="1.7976931348623157E308" mnemonicParsing="false" style="-fx-background-color: -fx-color-2; -fx-text-fill: -fx-color-4; -fx-font-weight: bold;" text="Abrir">
+                           <VBox.margin>
+                              <Insets top="25.0" />
+                           </VBox.margin>
+                        </Button>
+                     </children>
+                  </VBox>
+                  <VBox maxWidth="1.7976931348623157E308" prefWidth="0.0" style="-fx-background-color: -fx-color-2_5; -fx-border-color: -fx-color-2; -fx-background-radius: 12; -fx-border-radius: 12;" styleClass="pad-md, gap-sm" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Label style="-fx-text-fill: -fx-shade-5; -fx-font-weight: bold;" styleClass="fs-13-b" text="Cocina" />
+                        <Label style="-fx-text-fill: -fx-shade-4;" styleClass="fs-10-b" text="Ordenes y Estados" />
+                        <Button fx:id="btn_cocina" onAction="#abrirCocina" maxWidth="1.7976931348623157E308" mnemonicParsing="false" style="-fx-background-color: -fx-color-2; -fx-text-fill: -fx-color-4; -fx-font-weight: bold;" text="Abrir">
+                           <VBox.margin>
+                              <Insets top="25.0" />
+                           </VBox.margin>
+                        </Button>
+                     </children>
+                  </VBox>
+                  <VBox maxWidth="1.7976931348623157E308" prefWidth="0.0" style="-fx-background-color: -fx-color-2_5; -fx-border-color: -fx-color-2; -fx-background-radius: 12; -fx-border-radius: 12;" styleClass="pad-md, gap-sm" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Label style="-fx-text-fill: -fx-shade-5; -fx-font-weight: bold;" styleClass="fs-13-b" text="Administracion" />
+                        <Label style="-fx-text-fill: -fx-shade-4;" styleClass="fs-10-b" text="Productos, categorías, mesas." />
+                        <Button fx:id="btn_admin" onAction="#abrirAdmin" maxWidth="1.7976931348623157E308" mnemonicParsing="false" style="-fx-background-color: -fx-color-2; -fx-text-fill: -fx-color-4; -fx-font-weight: bold;" text="Abrir">
+                           <VBox.margin>
+                              <Insets top="25.0" />
+                           </VBox.margin>
+                        </Button>
+                        <Label style="-fx-text-fill: #8a9a86; -fx-font-size: 12px;" wrapText="true" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+   <stylesheets>
+      <URL value="@Style/palette.css" />
+      <URL value="@Style/pad.css" />
+      <URL value="@Style/font.css" />
+   </stylesheets>
+</AnchorPane>

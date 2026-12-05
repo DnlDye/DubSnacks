@@ -1,0 +1,41 @@
+/* Slider: riel, pulgar y marcas */
+
+.slider {
+  -fx-padding: 6 0 6 0;
+}
+
+/* el riel: una sola capa, si no modena pinta 3 sombras encima */
+.slider .track {
+  -fx-background-color: -fx-color-2;
+  -fx-background-insets: 0;
+  -fx-background-radius: 4;
+  -fx-pref-height: 6;
+}
+
+/* la parte ya recorrida (sólo en sliders que no van de 0 a 1) */
+.slider .track:filled { -fx-background-color: -fx-color-3; }
+
+/* el pulgar: sin sombra, círculo del color de acento */
+.slider .thumb {
+  -fx-background-color: -fx-color-4;
+  -fx-background-insets: 0;
+  -fx-background-radius: 999;
+  -fx-pref-width: 14;
+  -fx-pref-height: 14;
+  -fx-effect: null;
+}
+
+.slider:hover .thumb,
+.slider:pressed .thumb,
+.slider:focused .thumb {
+  -fx-background-color: -fx-color-5;
+}
+
+/* marcas numéricas debajo */
+.slider .axis { -fx-tick-label-fill: -fx-shade-4; -fx-tick-length: 4; }
+.slider .axis .axis-tick-mark,
+.slider .axis .axis-minor-tick-mark { -fx-stroke: -fx-shade-3; }
+
+.slider:focused {
+  -fx-background-color: transparent;
+}
