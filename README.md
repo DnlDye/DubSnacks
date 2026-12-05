@@ -1,7 +1,7 @@
 # DubSnacks
 
 Sistema de pedidos de restaurante — Proyecto Final de Programación Orientada a Objetos (UNAH).
-JavaFX + FXML + persistencia en archivos de texto.
+JavaFX + FXML + TXT.
 
 ## Capturas
 
