@@ -45,4 +45,8 @@ Ultimo_Projecto/
 | `cocina` | `cocina123` | COCINERO |
 | `demo` | `demo123` | SI_BRO_ESTE_ROL_EXISTE_Y_TIENE_ACCESO_A_TODO |
 
+## Licencia
+
+MIT para sentirme pro. Ver [LICENSE](LICENSE).
+
 <!-- MIT porque porque no -->
