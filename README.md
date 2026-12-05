@@ -3,6 +3,10 @@
 Sistema de pedidos de restaurante — Proyecto Final de Programación Orientada a Objetos (UNAH).
 JavaFX + FXML + TXT.
 
+## Diagrama de clases
+
+![](docs/screenshots/00_diagrama-clases.png)
+
 ## Capturas
 
 | Login | Dashboard |
@@ -40,3 +44,5 @@ Ultimo_Projecto/
 | `cajero` | `caja123` | CAJERO |
 | `cocina` | `cocina123` | COCINERO |
 | `demo` | `demo123` | SI_BRO_ESTE_ROL_EXISTE_Y_TIENE_ACCESO_A_TODO |
+
+<!-- MIT porque porque no -->
