@@ -3,6 +3,20 @@
 Sistema de pedidos de restaurante — Proyecto Final de Programación Orientada a Objetos (UNAH).
 JavaFX + FXML + persistencia en archivos de texto.
 
+## Capturas
+
+| Login | Dashboard |
+| :---: | :---: |
+| ![](docs/screenshots/01_login.png) | ![](docs/screenshots/02_dashboard.png) |
+
+| Caja | Cocina |
+| :---: | :---: |
+| ![](docs/screenshots/03_caja.png) | ![](docs/screenshots/04_cocina.png) |
+
+| Administración |
+| :---: |
+| ![](docs/screenshots/05_admin.png) |
+
 ## Estructura
 
 ```

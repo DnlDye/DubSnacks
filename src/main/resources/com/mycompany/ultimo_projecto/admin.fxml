@@ -22,7 +22,7 @@
                   <Label fx:id="lblTitulo" minWidth="0.0" style="-fx-text-fill: -fx-color-4;" styleClass="fs-18-b" text="Administración" />
                   <Label fx:id="lblRol" style="-fx-background-color: -fx-color-2; -fx-text-fill: -fx-color-4; -fx-background-radius: 12; -fx-padding: 3 10 3 10;" styleClass="fs-10-b" text="ADMINISTRADOR" />
                   <Region HBox.hgrow="ALWAYS" />
-                  <Button fx:id="btnSalir" onAction="#volverDashboard" minWidth="0.0" style="-fx-background-color: -fx-color-2; -fx-border-color: -fx-color-4; -fx-border-radius: 11; -fx-background-radius: 11;" text="Salir">
+                  <Button fx:id="btnSalir" onAction="#volverDashboard" minWidth="0.0" style="-fx-background-color: -fx-color-2; -fx-border-color: -fx-color-4; -fx-border-radius: 11; -fx-background-radius: 11;" text="Volver">
                      <styleClass>
                         <String fx:value="fs-13" />
                         <String fx:value="pad-btn" />
